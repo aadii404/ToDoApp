@@ -5,36 +5,42 @@ A simple and user-friendly To-Do List Android application built using Kotlin, Je
 This project was developed as a hands-on learning project to understand modern Android development concepts and local data storage.
 ## 📱 Screenshots
 
-### 1. Home Screen
-**File:** `Home Screen.png`
-
-![Home Screen](screenshots/Home%20Screen.png)
-
-### 2. Create New Task
-**File:** `New Task.png`
-
-![New Task](screenshots/New%20Task.png)
-
-### 3. Save Task
-**File:** `Save Task.png`
-
-![Save Task](screenshots/Save%20Task.png)
-
-### 4. All Tasks
-**File:** `All Task.png`
-
-![All Tasks](screenshots/All%20Task.png)
-
-### 5. Mark Task as Done
-**File:** `Mark as Done.png`
-
-![Mark as Done](screenshots/Mark%20as%20Done.png)
-
-### 6. Update Existing Task
-**File:** `Update Task.png`
-
-![Update Task](screenshots/Update%20Task.png)
-
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <b>Home Screen</b><br/>
+      <img src="screenshots/Home%20Screen.png" width="180"/>
+      <br/><sub>Home Screen.png</sub>
+    </td>
+    <td align="center" width="33%">
+      <b>Create New Task</b><br/>
+      <img src="screenshots/New%20Task.png" width="180"/>
+      <br/><sub>New Task.png</sub>
+    </td>
+    <td align="center" width="33%">
+      <b>Save Task</b><br/>
+      <img src="screenshots/Save%20Task.png" width="180"/>
+      <br/><sub>Save Task.png</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <b>All Tasks</b><br/>
+      <img src="screenshots/All%20Task.png" width="180"/>
+      <br/><sub>All Task.png</sub>
+    </td>
+    <td align="center" width="33%">
+      <b>Mark as Done</b><br/>
+      <img src="screenshots/Mark%20as%20Done.png" width="180"/>
+      <br/><sub>Mark as Done.png</sub>
+    </td>
+    <td align="center" width="33%">
+      <b>Update Task</b><br/>
+      <img src="screenshots/Update%20Task.png" width="180"/>
+      <br/><sub>Update Task.png</sub>
+    </td>
+  </tr>
+</table>
 ## ✨ Features
 
 - ➕ Add new tasks
